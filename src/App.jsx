@@ -460,9 +460,9 @@ const TRANSLATIONS = {
     },
     socialMedia: {
       badge: 'Gallery & Social Media',
-      title: 'Instagram @tamanrekreasialammayang',
+      title: 'Instagram @alammayangpekanbaru',
       desc: 'Catch a glimpse of visitor excitement, weekend music events, and scenic views from our official Instagram.',
-      followBtn: 'Follow @tamanrekreasialammayang',
+      followBtn: 'Follow @alammayangpekanbaru',
       viewPost: 'View this post on Instagram'
     },
     mobileBar: {
@@ -1624,7 +1624,7 @@ export default function AlamMayangApp() {
                 </div>
 
                 <a 
-                  href="https://instagram.com/tamanrekreasialammayang" 
+                  href="https://instagram.com/alammayangpekanbaru" 
                   target="_blank" 
                   rel="noopener noreferrer"
                   style={{ ...styles.btnSecondary, width: '100%', textAlign: 'center', display: 'block', padding: '12px', textDecoration: 'none', fontSize: '12px', marginTop: '10px' }}
